@@ -17,6 +17,7 @@
 
         <nav class="navbar navbar-expand-lg bg-primary-subtle">
             <div class="container-fluid">
+
                 <a class="navbar-brand" href="#">UMS</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                     data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
@@ -29,10 +30,10 @@
                             <a class="nav-link active" aria-current="page" href="#">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Features</a>
+                            <a class="nav-link" href="./create.html">User</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Pricing</a>
+                            <a class="nav-link" href="#">New</a>
                         </li>
 
                     </ul>
@@ -43,8 +44,10 @@
     </header>
 
     <main>
+       
         <section class="users">
             <div class="container">
+                <div class="text-danger d-none errorclass">error !</div>
                 <div class="row">
 <table class="table">
   <thead>
@@ -54,6 +57,9 @@
       <th scope="col">ACTION</th>
     </tr>
   </thead>
+   <div class="spinner-border text-primary mb-5" >
+  <span class="visually-hidden">Loading...</span>
+</div>
 <tbody class="users-data">
 
 </tbody>

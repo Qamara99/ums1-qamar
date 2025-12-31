@@ -7,8 +7,8 @@ const getuser=async()=>{
 
 
 const displayuser=async()=>{
-
-    const result=await getuser();
+try{
+        const result=await getuser();
     const users=result.users.map((user)=>{
         return `
 
@@ -17,6 +17,7 @@ const displayuser=async()=>{
         <td><img src="${user.imageUrl}" width="100px"></td>
         <td>
     <button class ="btn btn-outline-danger" onclick=deleteuser(${user.id})>DELETE</button>
+    <a class ="btn btn-outline-info" href="./details.html?userId=${user.id}">DETAILS</a>
         
     </td>
         </tr>
@@ -27,6 +28,17 @@ const displayuser=async()=>{
     }).join(' ');
 
     document.querySelector(".users .row .users-data").innerHTML=users;
+
+}
+catch(error)
+{
+   document.querySelector(".errorclass").classList.remove("d-none")
+
+}
+finally{
+            document.querySelector(".spinner-border").classList.add("d-none");
+
+}
 }
 displayuser();
 const deleteuser=async(id)=>{
